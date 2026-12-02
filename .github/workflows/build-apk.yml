@@ -46,6 +46,7 @@ jobs:
 
       - name: Ícone, cores e permissões
         run: |
+          sudo apt-get update && sudo apt-get install -y imagemagick
           cd app
           RES=android/app/src/main/res
           for d in "mdpi 48 108" "hdpi 72 162" "xhdpi 96 216" "xxhdpi 144 324" "xxxhdpi 192 432"; do
